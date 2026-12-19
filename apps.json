@@ -8,13 +8,13 @@
       "bundleIdentifier": "us.marting.parkbud",
       "developerName": "KikeMartinG93",
       "subtitle": "Street-cleaning parking reminders for your block",
-      "localizedDescription": "ParkBud looks up your street-cleaning schedule from an address and tells you which side of the street to park on. Follow light or dark mode, and add the Lock Screen widget or Apple Watch complication.\n\nThis listing is ParkBud 2.0.2. SideStore will re-sign the IPA with your Apple ID before install. Refresh about every 7 days if you use a free developer account. Widget, Watch, and App Group extras may not survive every signing setup; the iPhone app is the install target.",
+      "localizedDescription": "ParkBud looks up your street-cleaning schedule from an address and tells you which side of the street to park on. Follow light or dark mode, and add the Lock Screen widget or Apple Watch complication.\n\nThis listing is ParkBud 2.0.3. FlareStore or SideStore will re-sign the IPA before install. When signing in FlareStore, turn on Fix shared app data so the widgets can read the saved address.",
       "iconURL": "https://raw.githubusercontent.com/KikeMartinG93/parkbud-ipa/main/icon.png",
       "tintColor": "#69EA28",
-      "downloadURL": "https://github.com/KikeMartinG93/parkbud-ipa/releases/download/v2.0.2/ParkBud.ipa",
-      "size": 6808672,
-      "version": "2.0.2",
-      "versionDate": "2026-10-30",
+      "downloadURL": "https://github.com/KikeMartinG93/parkbud-ipa/releases/download/v2.0.3/ParkBud.ipa",
+      "size": 6869896,
+      "version": "2.0.3",
+      "versionDate": "2026-12-18",
       "permissions": [
         {
           "type": "location",
@@ -22,6 +22,14 @@
         }
       ],
       "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/KikeMartinG93/parkbud-ipa/releases/download/v2.0.3/ParkBud.ipa",
+          "size": 6869896,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Lock Screen widget and Watch complication can read the saved address after sideload re-signing."
+        },
         {
           "version": "2.0.2",
           "date": "2026-10-30",
